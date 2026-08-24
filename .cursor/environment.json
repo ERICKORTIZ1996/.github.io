@@ -1,0 +1,15 @@
+{
+  "name": "Regresion lineal (minimos cuadrados) notebook",
+  "build": {
+    "dockerfile": "Dockerfile",
+    "context": ".."
+  },
+  "install": "pip install --no-cache-dir -r requirements.txt && python -m ipykernel install --sys-prefix --name python3 --display-name 'Python 3 (ipykernel)'",
+  "terminals": [
+    {
+      "name": "jupyter-lab",
+      "command": "jupyter lab --ip=0.0.0.0 --port=8888 --no-browser --ServerApp.token='' --ServerApp.password='' --ServerApp.root_dir=/workspace"
+    }
+  ],
+  "ports": [8888]
+}
